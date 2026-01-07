@@ -1,0 +1,34 @@
+<html>
+    <style>
+        body {
+  display:flex; flex-direction:column; justify-content:center;
+  min-height:100vh;
+  background-color: rgb(43, 42, 42);
+  color:white
+}
+        </style>
+    <head>
+        <title>
+            Kaliteye hoşgeldiniz
+        </title>
+    </head>
+    <body style="margin-top: 30px;margin-left: 30px; ">
+        <p>OTOMATİK DNS LİST DÜZENLEYİCİ</p>
+        <p>LİSTEYİ YÜKLE KEYFİNE BAK</p>
+        <form action="{% url 'hello:index' %}" method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            <input type="file"
+                   title="Upload excel file"
+                   name="excel_file"
+                   style="border: 1px solid black; padding: 5px;"
+                   required="required">
+            <p>
+            <input type="submit"
+                   value="Upload"
+                   style="border: 1px solid green; padding:5px; border-radius: 2px; cursor: pointer;">
+        </form>
+        <img src="https://64.media.tumblr.com/c9cef8b608af9de077b12cb05df1841c/0d3552bb8ef8ed76-bf/s640x960/95583acdce420cfc7f844be2c53963f9ba3e7309.jpg"/>
+
+        <p></p>
+    </body>
+</html>
